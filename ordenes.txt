@@ -1,0 +1,6 @@
+1;30111222;PC de escritorio;HP;ProDesk 400;Muy lenta, tarda mucho en arrancar;NO;ENTREGADO;2026-11-10;2026-11-14;1.5;false
+2;28999000;Notebook;Dell;Inspiron 13;El teclado no funciona;13.3;CANCELADO;2026-11-18;-;0.0;false
+3;40222333;Tablet;Samsung;Galaxy Tab A8;Pantalla astillada, el táctil no responde;SI;EN_DIAGNOSTICO;2026-11-20;-;0.0;false
+4;35444555;PC de escritorio;Armada;Ryzen 5 + RTX 3060;Se reinicia al jugar, temperatura alta;SI;LISTO;2026-11-25;-;3.0;true
+5;30111222;Notebook;Lenovo;IdeaPad 3;No enciende, posible falla de fuente;15.6;EN_REPARACION;2026-11-30;-;2.5;false
+6;35444555;Notebook;Acer;Aspire 5;La pantalla muestra líneas verticales;15.6;RECIBIDO;2026-12-03;-;0.0;false

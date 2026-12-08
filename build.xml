@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NetBeans genera nbproject/build-impl.xml automáticamente al abrir el proyecto. -->
+<project name="TallerTecnoFix" default="default" basedir=".">
+    <description>Builds, tests, and runs the project TallerTecnoFix.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>

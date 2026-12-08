@@ -1,0 +1,4 @@
+1;SSD 480 GB;45000.0;1
+4;Pasta térmica;9000.0;1
+4;Cooler de CPU;35000.0;1
+5;Cargador original 65W;28000.0;1
