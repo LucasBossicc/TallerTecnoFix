@@ -15,7 +15,7 @@ Aplicación de escritorio en **Java + Swing** con arquitectura **MVC + DAO** y p
 - **Apache NetBeans** (recomendado, es el que usamos en la cursada) **o** cualquier consola con `javac`.
 - No necesita librerías externas ni base de datos.
 
-### Opción A — NetBeans (recomendada)
+### Opción A — NetBeans 
 1. Descomprimir el `.zip` (o descargar la carpeta del Drive).
 2. En NetBeans: **File → Open Project…** y elegir la carpeta **`TallerTecnoFix`** (tiene el ícono de proyecto).
    - Si NetBeans avisa que regenera `build-impl.xml`, aceptar: es un archivo que NetBeans arma solo.
@@ -24,14 +24,18 @@ Aplicación de escritorio en **Java + Swing** con arquitectura **MVC + DAO** y p
 
 > Si el proyecto no abre por diferencias de versión de NetBeans: **File → New Project → Java with Ant → Java Project with Existing Sources**, nombre `TallerTecnoFix`, carpeta del proyecto = esta carpeta, y en *Source Package Folders* agregar la carpeta `src`. Main class: `principal.TecnoFixMVC`.
 
-### Opción B — Sin NetBeans
-- **Windows:** doble clic en `ejecutar_windows.bat`.
-- **Mac / Linux:** `./ejecutar_mac_linux.sh`.
-- O a mano, desde la carpeta `TallerTecnoFix`:
-  ```
-  javac -encoding UTF-8 -d build/classes src/*/*.java
-  java -cp build/classes principal.TecnoFixMVC
-  ```
+### Opción B — Desde la terminal de Visual Studio Code
+1. En VS Code: File → Open Folder y elegir la carpeta TallerTecnoFix.
+2. Abrir la terminal: Terminal → New Terminal (o Ctrl + ñ).
+3. Escribir este comando y apretar Enter:
+    .\ejecutar_windows.bat
+
+Compila el proyecto y abre la aplicación. Para volver a abrirla, se repite el mismo comando.
+
+Mac / Linux: ./ejecutar_mac_linux.sh
+O a mano, desde la carpeta TallerTecnoFix:
+javac -encoding UTF-8 -d build/classes src/*/*.java
+java -cp build/classes principal.TecnoFixMVC
 
 ### Datos
 - Los datos viven en `clientes.txt`, `ordenes.txt` y `repuestos.txt`, **en la carpeta del proyecto** (ruta relativa: hay que ejecutar desde ahí, que es lo que hace NetBeans).
