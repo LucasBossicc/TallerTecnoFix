@@ -156,5 +156,9 @@ Por eso el controlador no deja ingresar el símbolo `;` en ningún dato. Si una 
 - Material de la cursada (Prof. Giuliana Dealbera Etchechoury): apuntes y cheatsheets de POO, Swing (componentes, CardLayout, JTable, JList), MVC, DAO con archivo de texto y Gráficos 2D; proyecto de ejemplo "Reserva" (MVC + DAO).
 
 
-## 5. Video explicativo
+## 5. prompts y utilizacion de ia:
+- las capturas de los prompts de uso de la ia estan en docs/prompts
+
+
+## 6. Video explicativo
 **Link:** _pegar acá el link de YouTube o Drive (con acceso sin restricciones)_
