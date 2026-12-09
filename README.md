@@ -161,4 +161,4 @@ Por eso el controlador no deja ingresar el símbolo `;` en ningún dato. Si una 
 
 
 ## 6. Video explicativo
-**Link:** _pegar acá el link de YouTube o Drive (con acceso sin restricciones)_
+**Link:**   https://drive.google.com/file/d/1waFgRRgGonmqqeJ682KGgo0aqHk2MIwG/view?usp=sharing
